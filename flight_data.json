@@ -1,0 +1,70 @@
+{
+  "flights": [
+    {
+      "callsign": "A123",
+      "start_x": -5000,
+      "start_y": -3000,
+      "velocity_changes": [
+        {
+          "time": 0.0,
+          "vx": 150,
+          "vy": 120
+        },
+        {
+          "time": 15.0,
+          "vx": 180,
+          "vy": 100
+        },
+        {
+          "time": 30.0,
+          "vx": 160,
+          "vy": 80
+        }
+      ]
+    },
+    {
+      "callsign": "B456",
+      "start_x": -8000,
+      "start_y": 2000,
+      "velocity_changes": [
+        {
+          "time": 0.0,
+          "vx": 200,
+          "vy": -50
+        },
+        {
+          "time": 20.0,
+          "vx": 180,
+          "vy": -80
+        },
+        {
+          "time": 35.0,
+          "vx": 150,
+          "vy": -60
+        }
+      ]
+    },
+    {
+      "callsign": "C789",
+      "start_x": 3000,
+      "start_y": 4000,
+      "velocity_changes": [
+        {
+          "time": 0.0,
+          "vx": -100,
+          "vy": -180
+        },
+        {
+          "time": 10.0,
+          "vx": -120,
+          "vy": -150
+        },
+        {
+          "time": 25.0,
+          "vx": -80,
+          "vy": -120
+        }
+      ]
+    }
+  ]
+}
